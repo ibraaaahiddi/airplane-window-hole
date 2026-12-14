@@ -1,4 +1,4 @@
-name: Render 3D Short
+name: Render 3D Short (GitHub Cloud)
 
 on:
   workflow_dispatch:
@@ -8,7 +8,7 @@ on:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 55
 
     steps:
       - name: Checkout
@@ -28,14 +28,22 @@ jobs:
           tar -xf blender-4.5.9-linux-x64.tar.xz
           echo "BLENDER_PATH=$PWD/blender-4.5.9-linux-x64/blender" >> $GITHUB_ENV
 
-      - name: Render Blender shots
+      - name: Render Blender shots (cloud, fast settings)
         run: |
           export KIT_ENGINE=CYCLES
-          export KIT_SAMPLES=32
+          export KIT_SAMPLES=8
+          export KIT_ADAPT=0.1
           export KIT_PNG=1
           node scripts/cli.mjs shots airplane-window-hole
 
-      - name: Encode final video
+      - name: Upload rendered frames artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: cloud-rendered-frames
+          path: public/shots/airplane-window-hole/
+          retention-days: 7
+
+      - name: Encode final video (cloud)
         run: node scripts/cli.mjs video airplane-window-hole
 
       - name: Upload video artifact
