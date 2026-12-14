@@ -1,24 +1,22 @@
 {
-  "title": "Why is the sky blue?",
+  "title": "Why airplane windows have a tiny hole",
   "accent": "#ffd400",
   "shots": [
-    { "name": "sun", "frames": 100 },
-    { "name": "prism", "frames": 130 },
-    { "name": "molecules", "frames": 250 },
-    { "name": "sunset", "frames": 130, "hold": 60 }
+    { "name": "seal", "frames": 100 },
+    { "name": "pressure", "frames": 110 },
+    { "name": "condensation", "frames": 100 },
+    { "name": "viewport", "frames": 80 }
   ],
   "captions": [
-    { "at": 0, "text": "why is the sky *blue*?" },
-    { "at": 45, "text": "and not like... *purple?*" },
-    { "at": 100, "text": "sunlight looks white" },
-    { "at": 150, "text": "but its secretly *every* *color* mixed together" },
-    { "at": 230, "text": "air is full of tiny molecules" },
-    { "at": 290, "text": "*red* light goes straight through" },
-    { "at": 330, "text": "but *blue* waves are short and bonk off everything" },
-    { "at": 410, "text": "so blue gets scattered *everywhere*" },
-    { "at": 480, "text": "at sunset light travels way farther" },
-    { "at": 530, "text": "the blue gets scattered out" },
-    { "at": 575, "text": "so *orange* wins" },
-    { "at": 620, "text": "follow for more *brain* *snacks*" }
+    { "at": 0, "text": "why airplane windows have that tiny hole" },
+    { "at": 30, "text": "and what it actually does" },
+    { "at": 70, "text": "it's not a defect it's a feature" },
+    { "at": 90, "text": "keeping the window clear" },
+    { "at": 110, "text": "between cabin pressure and outside" },
+    { "at": 140, "text": "preventing fog and frost" },
+    { "at": 160, "text": "equalizing pressure across" },
+    { "at": 180, "text": "the double-pane sandwich" },
+    { "at": 210, "text": "so you can breathe easy" },
+    { "at": 230, "text": "follow for more plane facts" }
   ]
 }
