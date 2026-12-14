@@ -1,0 +1,11 @@
+{
+  "title": "Your topic here",
+  "accent": "#ffd400",
+  "shots": [
+    { "name": "intro", "frames": 90, "hold": 30 }
+  ],
+  "captions": [
+    { "at": 0, "text": "this is the *hook*" },
+    { "at": 60, "text": "explain one idea per caption" }
+  ]
+}

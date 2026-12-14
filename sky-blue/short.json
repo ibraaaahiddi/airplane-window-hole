@@ -1,0 +1,22 @@
+{
+  "title": "Why airplane windows have a tiny hole",
+  "accent": "#ffd400",
+  "shots": [
+    { "name": "seal", "frames": 100 },
+    { "name": "pressure", "frames": 110 },
+    { "name": "condensation", "frames": 100 },
+    { "name": "viewport", "frames": 80 }
+  ],
+  "captions": [
+    { "at": 0, "text": "why airplane windows have that tiny hole" },
+    { "at": 30, "text": "and what it actually does" },
+    { "at": 70, "text": "it's not a defect it's a feature" },
+    { "at": 90, "text": "keeping the window clear" },
+    { "at": 110, "text": "between cabin pressure and outside" },
+    { "at": 140, "text": "preventing fog and frost" },
+    { "at": 160, "text": "equalizing pressure across" },
+    { "at": 180, "text": "the double-pane sandwich" },
+    { "at": 210, "text": "so you can breathe easy" },
+    { "at": 230, "text": "follow for more plane facts" }
+  ]
+}

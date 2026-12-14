@@ -1,0 +1,41 @@
+{
+  "name": "explainer3d",
+  "scripts": {
+    "dev": "remotion studio --port 3001",
+    "make": "node scripts/cli.mjs make",
+    "shots": "node scripts/cli.mjs shots",
+    "still": "node scripts/cli.mjs still",
+    "video": "node scripts/cli.mjs video",
+    "new": "node scripts/cli.mjs new",
+    "doctor": "node scripts/cli.mjs doctor",
+    "typecheck": "tsc -p ."
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  },
+  "version": "0.1.0",
+  "description": "Make 3D explainer shorts (TikTok / YouTube Shorts / Reels) with Blender + Remotion, driven by Claude Code or Codex.",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nullkiro/explainer3d.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/nullkiro/explainer3d/issues"
+  },
+  "homepage": "https://github.com/nullkiro/explainer3d#readme"
+}

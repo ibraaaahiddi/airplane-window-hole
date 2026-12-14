@@ -1,0 +1,7 @@
+node_modules/
+out/
+public/shots/
+*.blend1
+__pycache__/
+.DS_Store
+Thumbs.db

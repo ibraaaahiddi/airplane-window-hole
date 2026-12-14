@@ -1,0 +1,24 @@
+{
+  "title": "Why is the sky blue?",
+  "accent": "#ffd400",
+  "shots": [
+    { "name": "sun", "frames": 100 },
+    { "name": "prism", "frames": 130 },
+    { "name": "molecules", "frames": 250 },
+    { "name": "sunset", "frames": 130, "hold": 60 }
+  ],
+  "captions": [
+    { "at": 0, "text": "why is the sky *blue*?" },
+    { "at": 45, "text": "and not like... *purple?*" },
+    { "at": 100, "text": "sunlight looks white" },
+    { "at": 150, "text": "but its secretly *every* *color* mixed together" },
+    { "at": 230, "text": "air is full of tiny molecules" },
+    { "at": 290, "text": "*red* light goes straight through" },
+    { "at": 330, "text": "but *blue* waves are short and bonk off everything" },
+    { "at": 410, "text": "so blue gets scattered *everywhere*" },
+    { "at": 480, "text": "at sunset light travels way farther" },
+    { "at": 530, "text": "the blue gets scattered out" },
+    { "at": 575, "text": "so *orange* wins" },
+    { "at": 620, "text": "follow for more *brain* *snacks*" }
+  ]
+}
