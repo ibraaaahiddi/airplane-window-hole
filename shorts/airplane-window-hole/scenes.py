@@ -7,7 +7,7 @@ import random
 
 from mathutils import Vector
 
-from kit import beam, camera, empty, key, mat, plane, point, prism, sphere
+from kit import beam, camera, empty, key, mat, plane, point, prism, sphere, world
 
 
 def window_seal():
